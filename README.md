@@ -23,7 +23,8 @@ Aplicação desktop desenvolvida em **Python** utilizando **CustomTkinter** para
 app-saude/
 │
 ├── assets/
-│   └── icon_heart.ico
+│   ├── icon_heart.ico
+│   └── screenshot.png
 ├── .gitignore
 ├── app.py
 ├── README.md
